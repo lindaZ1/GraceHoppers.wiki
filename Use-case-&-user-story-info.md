@@ -31,4 +31,5 @@ use case index: organize use case by name, primary actor, complexity, priority
 
 http://www.gatherspace.com/static/use_case_example.html
 
-User stories in project: owner, borrower, claimant, sysadmin, user 
+User stories in project: owner, borrower, claimant, sysadmin, user  
+https://github.com/lindaZ1/GraceHoppers.wiki.git
